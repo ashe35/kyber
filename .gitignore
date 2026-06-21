@@ -1,0 +1,22 @@
+# Secret keys (NEVER commit these!)
+*_secret.bin
+
+# Encrypted/Decrypted messages
+encrypted_msg_*.bin
+decrypted_*.txt
+ciphertext_*.bin
+msg_length_*.txt
+
+# Compiled executables
+*.exe
+*.out
+*.o
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
